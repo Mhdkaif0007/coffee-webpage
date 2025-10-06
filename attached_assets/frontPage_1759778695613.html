@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahwaé Gold - Where Coffee Meets Royalty</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23D4AF37'%3E%3Cpath d='M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4v-2z'/%3E%3C/svg%3E" alt="Coffee Icon">
+                <span>KAHWAÉ <span class="gold">GOLD</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">HOME</a></li>
+                <li><a href="#about" class="nav-link">ABOUT US</a></li>
+                <li><a href="#products" class="nav-link">PRODUCTS</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT US</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Where Coffee Meets Royalty – Kahwaé Gold</h1>
+                <p class="hero-subtitle">Indulge in the rich aroma and bold taste of premium Arabica and everyday blends crafted for true coffee lovers.</p>
+                <button class="cta-button">See All Products</button>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">ABOUT US</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="about-title">THE SPIRIT OF KAHWAÉ GOLD</h3>
+                    <p class="about-description">
+                        Born from a passion for the perfect brew, Kahwaé Gold brings together tradition and craftsmanship. Our beans are handpicked from the finest estates and roasted to perfection to bring out deep, satisfying flavors. Whether you're sipping on our luxurious Arabica or enjoying the everyday delight of our regular blend, every cup is a promise of quality.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <!-- <div class="coffee-beans-bg"></div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">OUR PRODUCTS</h2>
+            <div class="products-grid">
+                <div class="product-card" data-product="arabica">
+                    <div class="product-image">
+                        <div class="coffee-cup-icon">
+                            <svg viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="40" fill="#8B4513" stroke="#D4AF37" stroke-width="2"/>
+                                <path d="M30 35 Q50 20 70 35" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                                <path d="M35 45 Q50 30 65 45" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="product-title">ARABICA GOLD RANGE</h3>
+                    <p class="product-description">Premium highland beans with notes of dark chocolate and caramel</p>
+                </div>
+                <div class="product-card" data-product="regular">
+                    <div class="product-image">
+                        <div class="coffee-cup-icon">
+                            <svg viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="40" fill="#8B4513" stroke="#D4AF37" stroke-width="2"/>
+                                <path d="M30 35 Q50 20 70 35" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                                <path d="M35 45 Q50 30 65 45" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="product-title">REGULAR BREW RANGE</h3>
+                    <p class="product-description">Smooth everyday blend perfect for all brewing methods</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="product-package">
+                        <div class="package-front">
+                            <div class="package-logo">KAHWAÉ GOLD</div>
+                            <div class="coffee-cup-icon">
+                                <svg viewBox="0 0 100 100" fill="none">
+                                    <circle cx="50" cy="50" r="35" fill="#8B4513" stroke="#D4AF37" stroke-width="2"/>
+                                    <path d="M25 35 Q50 20 75 35" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                                    <path d="M30 45 Q50 30 70 45" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title"></h3>
+                    <div class="modal-weight">(500g)</div>
+                    <p class="modal-description">
+                        Sourced from the highlands, these 100% Arabica beans are handpicked and slow-roasted to preserve natural oils and bring out notes of dark chocolate, caramel, and subtle floral undertones. Perfect for French press, pour-over, or espresso lovers seeking luxury in every cup.
+                    </p>
+                    <div class="modal-price">$849.00</div>
+                    <div class="modal-details">
+                        <p><strong>Flavour Notes:</strong> <span class="flavor-notes"></span></p>
+                        <p><strong>Roast:</strong> <span class="roast-level"></span></p>
+                        <p><strong>Grind:</strong> <span class="grind-type"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">CONTACT US</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>+91 7676747784</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🌐</span>
+                            <span>www.kahwae.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Sakleshpur</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Section -->
+    <section class="thank-you">
+        <div class="container">
+            <div class="thank-you-content">
+                <h2 class="thank-you-title">THANK YOU</h2>
+                <div class="coffee-glass">
+                    <div class="glass-container">
+                        <div class="coffee-liquid"></div>
+                        <div class="foam"></div>
+                    </div>
+                </div>
+                <div class="contact-footer">
+                    <span>📞 +91 7676747784</span>
+                    <span>🌐 www.kahwae.com</span>
+                    <span>📍 Sakleshpur</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
